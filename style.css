@@ -64,9 +64,10 @@ hr.chsep{border:0;margin:80px 0 0}
 @media (max-width:640px){
   body{font-size:18px}
   header{padding:20px 0 12px;margin-bottom:32px}
-  nav{gap:0 22px}
+  nav{gap:0 16px}
   .book{grid-template-columns:minmax(0,1fr);margin-bottom:60px}
   .book .cover{width:210px;margin-bottom:24px}
   article{font-size:19px;line-height:1.6}
   .sample img{width:92px}.sample{gap:20px}
 }
+@media (max-width:360px){nav{font-size:15.5px;gap:0 12px}}
