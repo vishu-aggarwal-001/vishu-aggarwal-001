@@ -5,14 +5,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="google-site-verification" content="hOhHzAgIMuSJCuS-1IC7g4RXS9Zg5fjlCXGaZt2n95c" />
 <title>Vishu Aggarwal | Novelist, Clarinetist, Coder</title>
-<meta name="description" content="Vishu Aggarwal is the author of the novels The Aurora and The Beginning of Memory. He also plays the clarinet, writes music and codes.">
+<meta name="description" content="Vishu Aggarwal is the author of the novels The Aurora and The Beginning of Memory. Read free chapters, hear his clarinet music and see what he builds.">
 <link rel="canonical" href="https://vishu-aggarwal-001.github.io/vishu-aggarwal-001/">
 <meta property="og:title" content="Vishu Aggarwal | Novelist, Clarinetist, Coder">
-<meta property="og:description" content="Vishu Aggarwal is the author of the novels The Aurora and The Beginning of Memory. He also plays the clarinet, writes music and codes.">
+<meta property="og:description" content="Vishu Aggarwal is the author of the novels The Aurora and The Beginning of Memory. Read free chapters, hear his clarinet music and see what he builds.">
 <meta property="og:url" content="https://vishu-aggarwal-001.github.io/vishu-aggarwal-001/">
 <meta property="og:type" content="profile">
 <meta property="og:image" content="https://vishu-aggarwal-001.github.io/vishu-aggarwal-001/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f8f8f8">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/gloock.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 <script type="application/ld+json">
 {
@@ -52,45 +56,116 @@
 }
 </script>
 </head>
-<body class="home">
-<header>
-<nav aria-label="Site"><a href="./" aria-current="page">Me</a><a href="books.html">Books</a><a href="music.html">Music</a><a href="aries.html">Aries</a><a href="vector.html">VECTOR</a></nav>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+<div class="wrap">
+<a class="brand" href="./">Vishu Aggarwal</a>
+<nav class="links" aria-label="Main"><a href="#books">Books</a><a href="#make" data-kind="music">Music</a><a href="#make" data-kind="all">Projects</a><a href="#about">About</a></nav>
+<a class="btn" href="read/the-aurora.html">Read a free chapter</a>
+<button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-haspopup="dialog"></button>
+</div>
 </header>
-<main>
-<section class="hello">
-<img class="art" src="img/ship.webp" width="1520" height="1112" alt="Drawing from The Aurora: a cruise ship in a storm">
+<dialog class="menu" aria-label="Menu"><button class="shut" type="button" aria-label="Close menu"></button><a href="#books">Books</a><a href="#make" data-kind="music">Music</a><a href="#make" data-kind="all">Projects</a><a href="#about">About</a><a class="btn" href="read/the-aurora.html">Read a free chapter</a></dialog>
+<main id="main">
+<section class="wrap hero" id="top">
 <div>
-<h1>Vishu Aggarwal</h1>
-<p>I'm an eighth grader and I write novels. I've published two so far. I also play the clarinet, write my own music, and code.</p>
+<h1>Two novels, and the eighth grader who wrote them</h1>
+<p>I'm Vishu Aggarwal. I write books, play the clarinet and code. Both novels are on Amazon, and you can read the start of each one here for free.</p>
+<div class="btns"><a class="btn" href="read/the-aurora.html">Start The Aurora</a><a class="btn alt" href="#books">See both books</a></div>
+</div>
+<div class="stack">
+<img class="ship" src="img/ship-navy.webp" width="1520" height="1112" alt="">
+<img class="c c1" src="img/the-aurora-cover.jpg" width="600" height="960" alt="Cover of The Aurora: a cruise ship in a storm" fetchpriority="high">
+<img class="c c2" src="img/the-beginning-of-memory-cover.jpg" width="600" height="960" alt="Cover of The Beginning of Memory: a man and a child looking at an arched window">
 </div>
 </section>
-<section class="shelf" aria-label="My books">
-<div><img class="cover" src="img/the-aurora-cover.jpg" width="600" height="960" alt="Cover of The Aurora"><h2>The Aurora</h2><p class="links"><a href="read/the-aurora.html">Read a sample</a><a href="https://www.amazon.com/dp/B0HNZX4479">Buy it</a></p></div>
-<div><img class="cover" src="img/the-beginning-of-memory-cover.jpg" width="600" height="960" alt="Cover of The Beginning of Memory"><h2>The Beginning of Memory</h2><p class="links"><a href="read/the-beginning-of-memory.html">Read a sample</a><a href="https://www.amazon.com/dp/B0HPZC64DY">Buy it</a></p></div>
-</section>
-<section class="row">
-<h2>My family</h2>
-<div>
-<p>My dad, Vaneet, is a professor. His title is Reilly Professor of Industrial Engineering. My mom is Rashi, and I have a brother, Vyom. My uncle and aunt have helped me a lot too.</p>
-<p>My dad also runs the Amazon side of my books. He had always dreamed of helping kids, so the two of us built NumSpan, an app that teaches math.</p>
-<p>My grandma is learning English, and I'm working on an app for her that teaches it from Hindi. The last one she used was full of ads and asked her to pay. Mine won't.</p>
+
+<div id="books">
+<section class="book b1 navy" aria-labelledby="t1">
+<div class="wrap band">
+<div class="pic rise"><img class="scene" src="img/galley-light.webp" width="1200" height="862" alt="" loading="lazy"><a href="read/the-aurora.html" aria-label="Read the start of The Aurora"><img class="cover" src="img/the-aurora-cover.jpg" width="600" height="960" alt="" loading="lazy"></a></div>
+<div class="body rise">
+<h2 id="t1">The Aurora</h2>
+<p>David Marsh cooks on the <em>Aurora</em>, a cruise ship crossing from New York to Southampton. His name used to be David Saeron. Two years ago he walked out on the Indiana crime family that raised him, and took a job in a ship's kitchen under a new name.</p>
+<p>Then a passenger named Sophie tells him exactly who he is. There's a storm ahead, and somewhere in the North Atlantic another ship is waiting with its lights off.</p>
+<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0HNZX4479">Buy The Aurora</a><a class="btn alt" href="read/the-aurora.html">Read the prologue</a></div>
+</div>
 </div>
 </section>
-<section class="row">
-<h2>Music</h2>
-<div>
-<p>I play a B♭ clarinet and I love performing, on stage or at school events. I write my own pieces, and <a href="music.html">you can hear them here</a>.</p>
-<p>I also 3D-printed a tiny oboe. It played out of tune, so I'm designing a full-size one.</p>
+<section class="book b2" aria-labelledby="t2">
+<div class="wrap band">
+<div class="body rise">
+<h2 id="t2">The Beginning of Memory</h2>
+<p>In March 2020, Ryan's class is told to write a story about the Holocaust. His grandfather is a survivor who has never talked about it. With Ryan's parents stuck in London and the schools closing, he begins to, a little each night by the fire.</p>
+<p>He tells Ryan about the bakery in Kraków, the ghetto, and the night he had to let his little sister go. He has been looking for her for seventy-seven years. Now Ryan wants to try.</p>
+<div class="btns"><a class="btn" href="https://www.amazon.com/dp/B0HPZC64DY">Buy The Beginning of Memory</a><a class="btn alt" href="read/the-beginning-of-memory.html">Read chapter one</a></div>
+</div>
+<div class="pic rise"><a href="read/the-beginning-of-memory.html" aria-label="Read the start of The Beginning of Memory"><img class="cover" src="img/the-beginning-of-memory-cover.jpg" width="600" height="960" alt="" loading="lazy"></a></div>
 </div>
 </section>
-<section class="row">
-<h2>Things I'm building</h2>
-<div>
-<p><a href="aries.html">Aries</a> is an app where AI agents run a business. <a href="vector.html">VECTOR</a> is a coffee machine that starts from whole beans.</p>
-<p>I also write the code for my robotics team's robot, and I'm building a hovercraft for Science Olympiad.</p>
+</div>
+
+<section class="make" id="make" aria-labelledby="t3">
+<div class="wrap">
+<div class="head rise">
+<h2 id="t3">What else I make</h2>
+<div class="filter" role="group" aria-label="Show"><button type="button" data-kind="all" aria-pressed="true">Everything</button><button type="button" data-kind="music" aria-pressed="false">Music</button><button type="button" data-kind="apps" aria-pressed="false">Apps</button><button type="button" data-kind="machines" aria-pressed="false">Machines</button></div>
+</div>
+<p id="count" aria-live="polite" style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)"></p>
+<div class="grid">
+<article class="item aries rise" data-kind="apps"><svg viewBox="0 0 640 240" role="img" aria-label="The four stars of the constellation Aries" fill="#fff"><path d="M96 62 398 132 500 184 512 218" fill="none" stroke="#ff9ccb" stroke-width="2.5"/><circle cx="96" cy="62" r="6"/><circle cx="398" cy="132" r="10"/><circle cx="500" cy="184" r="8"/><circle cx="512" cy="218" r="5"/><g opacity=".6"><circle cx="40" cy="170" r="2"/><circle cx="168" cy="196" r="2.5"/><circle cx="232" cy="44" r="2"/><circle cx="300" cy="206" r="1.8"/><circle cx="352" cy="40" r="2.4"/><circle cx="452" cy="66" r="2"/><circle cx="560" cy="52" r="2.6"/><circle cx="604" cy="142" r="2"/><circle cx="196" cy="126" r="1.6"/><circle cx="260" cy="150" r="1.6"/></g></svg><h3>Aries</h3><p>An app where a team of AI agents runs a business. They ship orders, answer customers and update listings, and you decide what they have to ask you about first.</p><div class="more navy"><a class="txt" href="https://github.com/vishu-aggarwal-001/Aries/releases/latest">Get it for Android</a><a class="txt" href="https://github.com/vishu-aggarwal-001/Aries">See the code</a></div></article>
+<article class="item vector rise" data-kind="machines"><div class="slot"><!-- PHOTO SLOT (4:3). To use a real photo of VECTOR, replace this whole <svg> with:
+<img src="img/vector.jpg" width="1200" height="900" alt="VECTOR, a home-built coffee machine" loading="lazy"> -->
+<svg viewBox="0 0 400 300" role="img" aria-label="Simple drawing of a coffee machine pouring a cup" fill="none" stroke="#14233f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><path d="M132 40h136l-14 44H146z" fill="#fff"/><g fill="#14233f" stroke="none"><ellipse cx="172" cy="66" rx="9" ry="6" transform="rotate(-24 172 66)"/><ellipse cx="198" cy="70" rx="9" ry="6" transform="rotate(18 198 70)"/><ellipse cx="226" cy="65" rx="9" ry="6" transform="rotate(-12 226 65)"/></g><path d="M112 84h176v52H112zM112 136h64v110h-64zM96 246h208v22H96z" fill="#fff"/><path d="M130 100h70v20h-70z" fill="#c2246d"/><circle cx="256" cy="110" r="9"/><path d="M216 136h44v16h-12v10h-20v-10h-12z" fill="#14233f"/><path d="M238 164v24" stroke="#c2246d"/><path d="M206 192h64l-6 50h-52z" fill="#fff"/><path d="M270 202c22-2 20 28-4 26"/></svg></div><h3>VECTOR</h3><p>A coffee machine I'm building at home. It's meant to go from whole beans to a finished drink at the press of a button, and it runs on my own software. It isn't finished yet.</p></article>
+<article class="item score rise" data-kind="music"><div><h3>Chandni Raahein</h3><p>A ballad I wrote for B♭ clarinet. The title means “Moonlit Paths”. These are the first four bars.</p><div class="more"><a class="txt" href="music/chandni-raahein-clarinet.pdf">Sheet music (PDF)</a><a class="txt" href="music/chandni-raahein-clarinet-beginner.pdf">Easier version (PDF)</a></div></div><div class="staff" tabindex="0" role="group" aria-label="Sheet music"><img src="img/chandni-raahein-opening.webp" width="2235" height="294" alt="The first four bars of Chandni Raahein in music notation" loading="lazy"></div></article>
+<article class="item track rise" data-kind="music" data-peaks="69,75,83,70,77,67,79,79,92,92,67,61,64,54,60,53,68,73,77,67,71,75,83,68,72,81,95,68,68,73,79,82,83,77,87,79,83,80,79,71,83,88,90,89,97,90,94,88,77,86,76,88,90,83,66,59,46,62,55,62,58,70,66,70,64,62,60,71,62,70,75,71,56,79,68,54,45,41,43,29,52,57,55,56,84,92,75,81,80,78,79,83,84,81,78,88,88,99,88,89,88,79,86,74,82,89,84,90,89,87,86,86,73,65,57,46,26,13,6,6">
+<h3>Night of the Golden Lamps</h3>
+<div class="player"><button class="play" type="button" aria-label="Play Night of the Golden Lamps"></button><div class="wave"><input type="range" min="0" max="181" value="0" step="1" aria-label="Position in Night of the Golden Lamps"></div></div>
+<p class="time"><output>0:00</output> of 3:00</p>
+<div class="more"><a class="txt" href="music/night-of-the-golden-lamps.mp3" download>Download the MP3</a></div>
+<audio preload="none" src="music/night-of-the-golden-lamps.mp3"></audio>
+</article>
+<article class="item track rise" data-kind="music" data-peaks="7,6,33,38,37,45,40,51,50,57,62,69,71,65,71,74,72,65,67,77,68,67,67,72,71,74,65,71,81,59,59,58,58,60,62,55,62,61,61,60,62,58,61,61,56,53,48,50,47,59,69,78,87,38,10,71,76,72,76,75,76,70,70,80,76,74,77,74,78,76,72,81,93,26,24,25,31,57,53,60,51,64,70,64,65,73,82,94,70,58,80,85,79,78,75,71,77,86,94,91,82,83,80,75,77,89,88,99,56,42,61,46,64,56,98,63,46,12,6,6">
+<h3>Rangon Ka Dhamaka</h3>
+<div class="player"><button class="play" type="button" aria-label="Play Rangon Ka Dhamaka"></button><div class="wave"><input type="range" min="0" max="102" value="0" step="1" aria-label="Position in Rangon Ka Dhamaka"></div></div>
+<p class="time"><output>0:00</output> of 1:42 (backing track)</p>
+<div class="more"><a class="txt" href="music/rangon-ka-dhamaka-backing-track.mp3" download>Download the MP3</a></div>
+<audio preload="none" src="music/rangon-ka-dhamaka-backing-track.mp3"></audio>
+</article>
+<article class="item small rise" data-kind="apps"><h3>NumSpan</h3><p>An app that teaches kids math. My dad had always dreamed of helping kids, so we built it together.</p></article>
+<article class="item small rise" data-kind="apps"><h3>An app for my grandma</h3><p>It will teach her English from Hindi. The last app she used was full of ads and asked her to pay. Mine won't.</p></article>
+<article class="item small rise" data-kind="machines"><h3>A 3D-printed oboe</h3><p>I printed a tiny one and it played out of tune. I'm designing a full-size one now.</p></article>
+<article class="item wide rise" data-kind="machines"><h3>Robot code</h3><p>I write the code for my robotics team's robot, both the part we drive and the part where it runs by itself.</p></article>
+<article class="item wide rise" data-kind="machines"><h3>A hovercraft</h3><p>For Science Olympiad. One motor lifts it, and a propeller at the back pushes it.</p></article>
+</div>
+</div>
+</section>
+
+<section class="about" id="about" aria-labelledby="t4">
+<div class="wrap">
+<figure class="rise"><img src="img/fireside-navy.webp" width="1200" height="858" alt="Pen drawing of a rocking chair beside a fireplace" loading="lazy"><figcaption>The fireside from chapter one of <em>The Beginning of Memory</em></figcaption></figure>
+<div class="body rise">
+<h2 id="t4">About me</h2>
+<p>I'm in eighth grade, I love history, and I love performing, on stage or at school events.</p>
+<p>My dad, Vaneet, is a professor. His title is Reilly Professor of Industrial Engineering, and he also runs the Amazon side of my books. My mom is Rashi, and I have a brother, Vyom. My uncle and aunt have helped me in so many ways.</p>
+<p>If you've seen a corporate trainer who writes technical books under the name Vishu Aggarwal, that's somebody else.</p>
+<div class="btns"><a class="btn" href="read/the-beginning-of-memory.html">Read The Beginning of Memory</a><a class="btn alt" href="https://github.com/vishu-aggarwal-001">See my GitHub</a></div>
+</div>
 </div>
 </section>
 </main>
-<footer><span>© Vishu Aggarwal</span><a href="https://github.com/vishu-aggarwal-001">GitHub</a></footer>
+<footer class="navy">
+<div class="wrap">
+<div class="cols">
+<div><a class="brand" href="./">Vishu Aggarwal</a><p>Novels, clarinet music and software.</p></div>
+<div><h3>Read</h3><ul><li><a href="read/the-aurora.html">The Aurora sample</a></li><li><a href="read/the-beginning-of-memory.html">The Beginning of Memory sample</a></li></ul></div>
+<div><h3>Buy</h3><ul><li><a href="https://www.amazon.com/dp/B0HNZX4479">The Aurora</a></li><li><a href="https://www.amazon.com/dp/B0HPZC64DY">The Beginning of Memory</a></li></ul></div>
+<div><h3>Elsewhere</h3><ul><li><a href="https://github.com/vishu-aggarwal-001">GitHub</a></li><li><a href="https://github.com/vishu-aggarwal-001/Aries">Aries</a></li></ul></div>
+</div>
+<p class="copy">© 2026 Vishu Aggarwal</p>
+</div>
+</footer>
+<script src="site.js"></script>
 </body>
 </html>
