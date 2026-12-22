@@ -1,73 +1,67 @@
-/* TeX Gyre Pagella is a free Palatino, the lettering on the book covers. */
-@font-face{font-family:Pagella;src:url(fonts/pagella-regular.woff2) format("woff2");font-display:swap}
-@font-face{font-family:Pagella;src:url(fonts/pagella-italic.woff2) format("woff2");font-style:italic;font-display:swap}
-@font-face{font-family:Pagella;src:url(fonts/pagella-bold.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:Pagella;src:url(fonts/pagella-regular.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:Pagella;src:url(fonts/pagella-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:Pagella;src:url(fonts/pagella-bold.woff2) format("woff2");font-weight:700;font-style:normal;font-display:swap}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;background:#fff;color:#1d2126;font:19px/1.6 Pagella,Palatino,"Palatino Linotype","Book Antiqua",Georgia,serif}
-.page{max-width:880px;margin:0 auto;padding:0 24px}
+html,body{overflow-x:clip}
+body{margin:0}
 img{display:block;max-width:100%;height:auto}
-h1,h2,h3{font-weight:400;line-height:1.2;margin:0;text-wrap:balance}
-h1{font-size:34px}h2{font-size:30px}h3{font-size:23px}
-p{margin:0 0 .85em}
-a{color:#1c4a80;text-underline-offset:3px;text-decoration-thickness:1px}
-a:hover{text-decoration-thickness:2px}
-:focus-visible{outline:2px solid #1c4a80;outline-offset:3px}
-
-header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 32px;padding:30px 0 22px;border-bottom:1px solid #cfd4da;margin-bottom:56px}
-header .name{font-size:27px;line-height:1.3;margin:0}
-header .name a{color:inherit;text-decoration:none}
-nav{display:flex;flex-wrap:wrap;gap:0 26px}
-nav a{display:inline-block;padding:8px 0;text-decoration:none}
-nav a:hover,nav [aria-current]{text-decoration:underline}
-nav [aria-current]{color:inherit}
-
-.book{display:grid;grid-template-columns:270px minmax(0,1fr);gap:0 48px;align-items:start;margin-bottom:72px}
-.book .cover{box-shadow:0 1px 2px rgba(20,30,45,.3),0 8px 22px rgba(20,30,45,.16)}
-.book h2{margin:4px 0 14px}
-.links{display:flex;flex-wrap:wrap;align-items:center;gap:6px 26px;margin:24px 0 0}
+h1,h2,p{margin:0}h1,h2{text-wrap:balance}
+p+p{margin-top:.8em}
+a{text-underline-offset:4px}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+nav{display:flex;flex-wrap:wrap}
+nav a{display:inline-block;padding:10px 0;text-decoration:none}
+.links{display:flex;flex-wrap:wrap;align-items:center;gap:6px 24px;margin-top:22px}
 .links a{display:inline-block;padding:9px 0}
-.links .buy{background:#1c3557;color:#fff;text-decoration:none;padding:10px 20px 11px;border-radius:3px}
-.links .buy:hover{background:#0f2240}
-
-.about{border-top:1px solid #cfd4da;padding-top:40px;max-width:none}
-.about p,.text p{max-width:36em}
-.about h2,.text h1{margin-bottom:14px}
-
-.piece{padding:30px 0;border-top:1px solid #cfd4da}
-.text+.piece{margin-top:34px}
-.piece h2{font-size:25px;margin-bottom:4px}
-.piece p{margin-bottom:12px}
-.piece audio{display:block;width:100%;max-width:520px;margin:6px 0 8px}
-.piece .links{margin-top:4px}
-
-footer{border-top:1px solid #cfd4da;margin-top:64px;padding:22px 0 40px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 26px;font-size:17px}
-
-/* sample chapters */
-.sample{display:flex;gap:28px;align-items:end;max-width:620px;margin:0 auto 20px}
-.sample img{width:120px;box-shadow:0 1px 2px rgba(20,30,45,.3)}
-.sample p{margin:6px 0 0}
-article{max-width:620px;margin:0 auto;font-size:20px;line-height:1.65}
+.shelf .links{gap:0 18px;margin-top:4px}
+audio{display:block;width:100%;max-width:520px;margin-top:14px}
+footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 24px}
 article p{margin:0;text-indent:1.4em}
 article :is(.first,.noindent,.break,.orn,.chlabel){text-indent:0}
-article :is(h1,h2.ch){font-size:30px;text-align:center;margin:56px 0 26px}
-article h1 .num,article .chlabel{display:block;font-size:20px;font-style:italic;text-align:center;margin-bottom:6px}
+article :is(h1,h2.ch){text-align:center;margin:56px 0 26px}
+article h1 .num,article .chlabel{display:block;text-align:center;margin-bottom:6px;font-size:20px}
 article .chlabel{margin:56px 0 6px}article .chlabel+h2.ch{margin-top:0}
 article :is(.art,.chimg){margin:0 0 26px}
 article :is(.art,.chimg) img{width:min(100%,480px);margin:0 auto}
 article :is(.break,.orn){text-align:center;margin:1.4em 0}
 article .orn img{height:24px;width:auto;margin:0 auto}
 hr.chsep{border:0;margin:80px 0 0}
-.end{max-width:620px;margin:56px auto 0;border-top:1px solid #cfd4da;padding-top:28px}
-.end p{margin:0}
+article{font-family:Pagella,Palatino,Georgia,serif;font-size:20px;line-height:1.65;max-width:620px;margin:0 auto}
+.intro{display:flex;gap:26px;align-items:end;max-width:620px;margin:0 auto 20px}.intro .cover{width:120px}.intro p{margin-top:6px}
+.end{max-width:620px;margin:56px auto 0}
+@media (max-width:640px){article{font-size:19px;line-height:1.6}.intro .cover{width:92px}.intro{gap:18px}.intro h1{font-size:30px!important;overflow-wrap:anywhere}}
+/* Look 1, book jacket: the covers' own navy, glow, gold and lettering */
+body{background:#0f1f36;color:#e9e2d6;font:19px/1.62 Pagella,Palatino,Georgia,serif}
+header,main,footer{max-width:900px;margin:0 auto;padding:0 24px}
+header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:0 30px;padding-top:18px;position:relative;z-index:1}
+.name a{color:inherit;text-decoration:none;font-size:23px}
+nav{gap:0 26px}nav [aria-current]{color:#d9b871}nav a:hover{color:#d9b871}
+a{color:#f0b6d8}nav a{color:inherit}
+h1,h2{font-weight:400;line-height:1.2}
+h1{font-size:38px}h2{font-size:27px}
+.home header{justify-content:center}
+.home{overflow-x:clip}
+.hello{text-align:center;margin-top:-64px;padding-top:86px;position:relative}
+.hello::before{content:"";position:absolute;z-index:-1;left:50%;top:0;width:min(1300px,250vw);height:900px;transform:translateX(-50%);background:radial-gradient(ellipse 46% 44% at 50% 36%,#c94f9f 0,#92398f 26%,#4d2a68 56%,rgba(15,31,54,0) 100%)}
+body{position:relative;isolation:isolate}
+.hello .art{width:min(84%,470px);margin:0 auto}
+.hello h1{text-transform:uppercase;letter-spacing:.15em;margin-right:-.15em;font-size:clamp(30px,6.4vw,54px);color:#f6ead9;margin-top:26px}
+.hello p{max-width:30em;margin:16px auto 0;font-size:21px;line-height:1.5}
+.shelf{display:grid;grid-template-columns:1fr 1fr;gap:28px;max-width:640px;margin:58px auto 26px;text-align:center}
+.shelf .cover{width:100%;max-width:250px;margin:0 auto 18px}
+.shelf h2{font-size:23px}.shelf .links{justify-content:center}
+.cover{box-shadow:0 0 0 1px rgba(217,184,113,.45),0 18px 44px rgba(0,0,0,.5)}
+.row{max-width:640px;margin:0 auto;padding-top:46px}
+.row h2,.piece h2,.book h2{color:#d9b871;margin-bottom:10px}
+.inner main{padding-top:44px}.inner h1{margin-bottom:18px}.inner main>p{max-width:35em}
+.book{display:grid;grid-template-columns:250px minmax(0,1fr);gap:0 44px;margin:22px 0 66px}
+.piece{padding:26px 0;border-top:1px solid rgba(217,184,113,.35)}
+.btn{background:#d9b871;color:#14233c;text-decoration:none;padding:10px 20px 11px!important}
+.btn:hover{background:#ecd298}
+footer{margin-top:72px;padding-top:20px;padding-bottom:36px;border-top:1px solid rgba(217,184,113,.35);font-size:17px}
+.reader main{padding-top:36px}article :is(h1,h2.ch){font-size:30px;color:#d9b871}
+article :is(.art,.chimg,.orn) img{filter:invert(1);mix-blend-mode:screen}
+@media (max-width:640px){nav{gap:0 19px}body{font-size:18px}.book{grid-template-columns:1fr}.book .cover{width:210px;margin-bottom:24px}.shelf{gap:18px;margin-top:44px}.shelf h2{font-size:20px}.hello p{font-size:19px}.hello .art{width:94%}.shelf .links{flex-direction:column;gap:0}}
 
-@media (max-width:640px){
-  body{font-size:18px}
-  header{padding:20px 0 12px;margin-bottom:32px}
-  nav{gap:0 16px}
-  .book{grid-template-columns:minmax(0,1fr);margin-bottom:60px}
-  .book .cover{width:210px;margin-bottom:24px}
-  article{font-size:19px;line-height:1.6}
-  .sample img{width:92px}.sample{gap:20px}
-}
-@media (max-width:360px){nav{font-size:15.5px;gap:0 12px}}
+.reader article{background:#0f1f36}
